@@ -31,6 +31,16 @@ F9 opens the colour panel, F8 takes a screenshot, F10 rewinds, Shift+F9 saves a 
 
 The Commodore ROM files that normally sit in VICE's `data` folder are **not** included. See [BUILD.md](BUILD.md).
 
+## Credits
+
+- **The VICE Team** - Victrix256 is a fork of [VICE, the Versatile Commodore Emulator](https://vice-emu.sourceforge.io/). Everything that makes it a C64 emulator is their work; the people behind it are listed in `doc/vice.texi` and in the VICE documentation. Source: [VICE-Team/svn-mirror](https://github.com/VICE-Team/svn-mirror).
+- **Everyone VICE builds on** - reSID / reSIDfp for the SID chip, GTK, libpng and the others named in VICE's documentation.
+- **Victrix256 changes** - the colour panel (swatches, layers, picking, packs), the RGB sliders, CRT looks, cheats, rewind, the feedback log and the Windows packaging: Mong00se.
+- **Test card demo** - Mong00se (`demos/victrix256-test-card`).
+- **C64 ROMs and games** - not included and not mine. They belong to their owners; bring your own.
+
+Not affiliated with Commodore or the VICE Team. Full list: [CREDITS.md](CREDITS.md).
+
 ## Licence
 
 GPL v2 or later, as VICE. See [COPYING](COPYING) and [CREDITS.md](CREDITS.md). Thanks to the VICE Team and everyone VICE builds on. Not affiliated with Commodore or the VICE Team.
