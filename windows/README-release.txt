@@ -1,20 +1,21 @@
-VICTRIX256 EMULATOR 2        (c) 2026 Mong00se
-Free software, GPL v2 or later. A fork of VICE. Repaint any C64 game in 256 colours.
+VICTRIX256 EMULATOR 3        (c) 2026 Mong00se
+Free software, GPL v2 or later. A fork of VICE (the Versatile Commodore Emulator) - the program is still VICE's x64sc, with the Victrix256 colour panel added.
+Repaint any C64 game in 256 colours.
 
 START
-1. Drag your own Commodore ROMs into the roms folders (C64 ROMs into roms\C64, 1541 drive ROM into roms\DRIVES - each folder has a note).
+1. Drag your own Commodore ROMs into the C64 folder (kernal, basic, chargen) and the 1541 drive ROM into the DRIVES folder.
 2. Drag your own games into the games folders (disks, programs, cartridges, tapes, snapshots).
-3. Double-click Victrix256.bat. Or drag a game onto it.
-No ROMs and no games are included - bring your own.
+3. Double-click bin\x64sc.exe (or Victrix256.bat). Or drag a game onto Victrix256.bat.
+No ROMs and no games are included - bring your own. Experimental, and always will be unfinished.
 
 WHERE THINGS GO
-  roms\C64            kernal-901227-03.bin  basic-901226-01.bin  chargen-901225-01.bin
-  roms\DRIVES         dos1541-325302-01+901229-05.bin
-  games\disks         .d64 .g64 .d71 .d81
-  games\programs      .prg .p00 .t64 .lnx
-  games\cartridges    .crt
-  games\tapes         .tap .t64
-  games\snapshots     .vsf
+  C64\               kernal-901227-03.bin  basic-901226-01.bin  chargen-901225-01.bin
+  DRIVES\            dos1541-325302-01+901229-05.bin
+  games\disks        .d64 .g64 .d71 .d81
+  games\programs     .prg .p00 .t64 .lnx
+  games\cartridges   .crt
+  games\tapes        .tap .t64
+  games\snapshots    .vsf
 Open a game from the emulator's File menu, or drag a file onto Victrix256.bat.
 
 YOUR COLOURS (PACKS)

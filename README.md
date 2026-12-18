@@ -10,9 +10,9 @@ Freeze the game, click a part of the picture, click a swatch, and only that part
 
 ## Download
 
-Get the zip from **[Releases](../../releases)**: unzip it anywhere and double-click `Victrix256.bat`. Needs Windows 10 or 11, nothing to install.
+Get the zip from **[Releases](../../releases)**: unzip it anywhere. Needs Windows 10 or 11, nothing to install.
 
-**No ROMs and no games are included.** Put your own C64 ROMs in the `roms` folder (see `roms\README-ROMS.txt` inside the zip) and your own games in `games`.
+**No ROMs and no games are included.** Drag your own C64 ROMs into the `C64` folder and the 1541 drive ROM into `DRIVES` (each has a note), and your own games into `games`. Then double-click `bin\x64sc.exe` or `Victrix256.bat`. The program is VICE's own `x64sc`, with the Victrix256 colour panel added.
 
 ## Tested on
 
