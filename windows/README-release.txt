@@ -2,17 +2,26 @@ VICTRIX256 EMULATOR 2        (c) 2026 Mong00se
 Free software, GPL v2 or later. A fork of VICE. Repaint any C64 game in 256 colours.
 
 START
-1. Put your own ROMs in the roms folder (see roms\README-ROMS.txt).
-2. Double-click Victrix256.bat. Or drag a game onto it.
+1. Drag your own Commodore ROMs into the roms folders (C64 ROMs into roms\C64, 1541 drive ROM into roms\DRIVES - each folder has a note).
+2. Drag your own games into the games folders (disks, programs, cartridges, tapes, snapshots).
+3. Double-click Victrix256.bat. Or drag a game onto it.
+No ROMs and no games are included - bring your own.
 
 WHERE THINGS GO
-  games\disks        .d64 .g64 .d71 .d81
-  games\programs     .prg .p00 .t64 .lnx
-  games\cartridges   .crt
-  games\tapes        .tap .t64
-  games\snapshots    .vsf
-  packs, shots, logs, cheats - made by the emulator
-Open any of them from the emulator's File menu, or drag a file onto Victrix256.bat.
+  roms\C64            kernal-901227-03.bin  basic-901226-01.bin  chargen-901225-01.bin
+  roms\DRIVES         dos1541-325302-01+901229-05.bin
+  games\disks         .d64 .g64 .d71 .d81
+  games\programs      .prg .p00 .t64 .lnx
+  games\cartridges    .crt
+  games\tapes         .tap .t64
+  games\snapshots     .vsf
+Open a game from the emulator's File menu, or drag a file onto Victrix256.bat.
+
+YOUR COLOURS (PACKS)
+Games do NOT need their own folders. Press W in the colour panel to save your colours as a pack; the pack is named after the game's FILE NAME
+(Monty on the Run.crt -> MONTY-ON-THE-RUN), so the next time you open that same file its colours load by themselves, wherever the file lives.
+Rename or copy a game file and it counts as a new game. Packs, screenshots, logs, cheats and palettes are kept in
+%APPDATA%\vice\victrix256 - double-click "Open my colour packs.bat" to go there. Copy a .vxp pack file to share your colours.
 
 KEYS (F9 opens the colour panel)
 F9 panel - F8 screenshot - hold F5 REWIND (last 30 seconds, let go to play on) - Shift+F9 save a feedback log
