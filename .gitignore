@@ -1,0 +1,13 @@
+# (c) 2026 Mong00se
+*.o
+*.a
+*.exe
+*.dll
+autom4te.cache/
+config.status
+config.log
+.deps/
+*.bin
+*.rom
+build-out/
+stage/
