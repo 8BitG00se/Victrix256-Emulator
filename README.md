@@ -14,6 +14,10 @@ Get the zip from **[Releases](../../releases)**: unzip it anywhere and double-cl
 
 **No ROMs and no games are included.** Put your own C64 ROMs in the `roms` folder (see `roms\README-ROMS.txt` inside the zip) and your own games in `games`.
 
+## Tested on
+
+Only on my own PC so far: Intel Core i7-8700K (6 cores), 32 GB RAM, NVIDIA GeForce RTX 5070 Ti, Windows 11 Pro. It uses VICE's cycle-exact C64 core (x64sc) with the GTK3 front end, so an ordinary desktop PC from the last several years should be fine, but I have not tested anything else and have not measured a minimum. If it runs (or doesn't) on yours, tell me on the forum with your CPU and graphics card.
+
 ## Keys
 
 F9 opens the colour panel, F8 takes a screenshot, F10 rewinds, Shift+F9 saves a short feedback log (no file paths or user names). Everything else is in [VICTRIX256-README.md](VICTRIX256-README.md).
